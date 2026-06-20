@@ -1,0 +1,11 @@
+{
+  "name": "CuteCutePink",
+  "description": "A soft pastel pink layout overhaul for a clean and cute Spotify experience.",
+  "preview": "https://githubusercontent.com",
+  "readme": "https://githubusercontent.com",
+  "authors": ["BladeGH"],
+  "schemes": ["Base"],
+  "usercss": "user.css",
+  "colors": "color.ini",
+  "inject_theme_js": true
+}

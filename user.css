@@ -1,0 +1,35 @@
+/* Rounded corners and margins for a cleaner dashboard layout */
+.main-view-container, .main-navBar-navBar, .main-nowPlayingBar-container {
+    border-radius: 12px !important;
+    margin: 6px !important;
+    border: none !important;
+}
+
+/* Translucent pink player bar background */
+.main-nowPlayingBar-container {
+    background-color: rgba(255, 162, 204, 0.85) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* Smooth hover effects for song rows */
+.main-trackList-trackListRow {
+    border-radius: 8px !important;
+    transition: background-color 0.2s ease-in-out;
+}
+.main-trackList-trackListRow:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Custom rounded look for album art images */
+.main-image-image {
+    border-radius: 10px !important;
+}
+
+/* Minimalist scrollbars */
+::-webkit-scrollbar {
+    width: 6px !important;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.4) !important;
+    border-radius: 10px !important;
+}
